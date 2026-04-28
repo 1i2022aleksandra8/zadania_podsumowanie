@@ -1,0 +1,22 @@
+body { 
+    font-family: Arial; 
+    padding: 30px;
+}
+
+form { 
+    background: #e0f2fe; 
+    padding: 20px; 
+    border-radius: 5px; 
+    width: 250px;
+}
+
+#komunikator-b { 
+    color: red; 
+    margin-top: 20px; 
+    font-weight: bold; 
+}
+
+input { 
+    padding: 4px; 
+    border: 1px solid #aaa; 
+}

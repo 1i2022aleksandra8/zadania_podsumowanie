@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator Ceny 24</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="obszar_w">
+        <select id="sel-towar">
+            <option value="5">Stal zwykła (5zł/kg)</option>
+            <option value="12">Miedź okablowana (12zł/kg)</option>
+        </select>
+        <br><br>
+
+        Podaj ile kilo: <input type="number" id="inp-waga" value="1">
+        <br><br>
+
+        <input type="checkbox" id="check-premium"> Dopłata logistyczna 10%
+        <br><br>
+
+        <h2>Do zapłacenia: <span id="wartosc-wyn">0</span> zł!</h2>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
